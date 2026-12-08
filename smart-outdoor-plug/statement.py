@@ -10,6 +10,7 @@ from toolsaf.common.android import (
 
 # Start modeling the IoT system
 system = Builder.new("Deltaco Smart Outdoor Plug")
+system.tag("deltaco")
 
 # Services by the environment
 any_host = system.any("Services")
